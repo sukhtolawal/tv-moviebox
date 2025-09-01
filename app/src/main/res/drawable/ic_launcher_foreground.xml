@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+
+    <!-- Stylized bold S using a thick red stroke -->
+    <path
+        android:pathData="M64,28 C64,12 100,12 116,28 C132,44 132,64 116,80 C100,96 72,100 56,116 C40,132 44,160 76,172 C108,184 152,180 176,164"
+        android:strokeColor="#E50914"
+        android:strokeWidth="20"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+</vector>
